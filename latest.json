@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.17",
-  "file": "Flipside-0.4.17.apk",
-  "size": 272031,
-  "sha256": "58cf16bea354399392906335eba808ce36621e31490f4da5fc66034c594212a9",
-  "notes": "The first update from inside the app. Nothing else has changed."
+  "versionCode": 27,
+  "versionName": "0.4.19",
+  "file": "Flipside-0.4.19.apk",
+  "size": 276199,
+  "sha256": "a9ec20e337712252cf71719c02591b198334942c23b0f6debe8fb160f7c01cad",
+  "notes": "The list for adding widgets is folded up by app: tap an app to see its widgets. Trying an update again after one fails works better, and Flipside recovers more reliably from a crash."
 }
