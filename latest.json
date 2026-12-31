@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.4.19",
-  "file": "Flipside-0.4.19.apk",
+  "versionCode": 28,
+  "versionName": "0.4.20",
+  "file": "Flipside-0.4.20.apk",
   "size": 276199,
-  "sha256": "a9ec20e337712252cf71719c02591b198334942c23b0f6debe8fb160f7c01cad",
-  "notes": "The list for adding widgets is folded up by app: tap an app to see its widgets. Trying an update again after one fails works better, and Flipside recovers more reliably from a crash."
+  "sha256": "f9673ebaa1de72023ab33a196501fe85413da10b3fcaf755024daa7c1f849cc5",
+  "notes": "Long text in buttons and menus now wraps onto more lines, so you can read all of it with a big font."
 }
