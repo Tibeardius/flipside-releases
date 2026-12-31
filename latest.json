@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.17",
-  "file": "Flipside-0.4.17.apk",
-  "size": 272031,
-  "sha256": "58cf16bea354399392906335eba808ce36621e31490f4da5fc66034c594212a9",
-  "notes": "The first update from inside the app. Nothing else has changed."
+  "versionCode": 26,
+  "versionName": "0.4.18",
+  "file": "Flipside-0.4.18.apk",
+  "size": 276199,
+  "sha256": "a4eed4b0b70f4055833a1e9b2ab6f210147c2967ae748cebcccfb87d196f33d4",
+  "notes": "The widget list is now grouped by app. Tap an app to show or hide its widgets."
 }
