@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "0.4.24",
-  "file": "Flipside-0.4.24.apk",
-  "size": 280295,
-  "sha256": "b68017ad51988124e7d887d04326d732c9c3b4d4dd7b101abbde7396800eefd5",
-  "notes": "New: Customize > Screen timeout turns the cover off after 15, 30 or 45 seconds, 1 minute, or never. It starts at 30 seconds. Also: long button text wraps, updates are easier to find, and Flipside is better at staying on the cover."
+  "versionCode": 33,
+  "versionName": "0.4.25",
+  "file": "Flipside-0.4.25.apk",
+  "size": 288557,
+  "sha256": "be71ef07afd1082bbab382553f6663fb52250c4cabc2a241f0f8312c44b71a7a",
+  "notes": "Tidier settings: setup, updates and help each have their own page. Customize is grouped, with more room and on/off switches. Turning off the cover home now asks first."
 }
