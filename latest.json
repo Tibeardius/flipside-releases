@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.4.19",
-  "file": "Flipside-0.4.19.apk",
-  "size": 276199,
-  "sha256": "a9ec20e337712252cf71719c02591b198334942c23b0f6debe8fb160f7c01cad",
-  "notes": "The list for adding widgets is folded up by app: tap an app to see its widgets. Trying an update again after one fails works better, and Flipside recovers more reliably from a crash."
+  "versionCode": 32,
+  "versionName": "0.4.24",
+  "file": "Flipside-0.4.24.apk",
+  "size": 280295,
+  "sha256": "b68017ad51988124e7d887d04326d732c9c3b4d4dd7b101abbde7396800eefd5",
+  "notes": "New: Customize > Screen timeout turns the cover off after 15, 30 or 45 seconds, 1 minute, or never. It starts at 30 seconds. Also: long button text wraps, updates are easier to find, and Flipside is better at staying on the cover."
 }
