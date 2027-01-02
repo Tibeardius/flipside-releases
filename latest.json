@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "0.4.25",
-  "file": "Flipside-0.4.25.apk",
-  "size": 288557,
-  "sha256": "be71ef07afd1082bbab382553f6663fb52250c4cabc2a241f0f8312c44b71a7a",
-  "notes": "Tidier settings: setup, updates and help each have their own page. Customize is grouped, with more room and on/off switches. Turning off the cover home now asks first."
+  "versionCode": 34,
+  "versionName": "0.4.26",
+  "file": "Flipside-0.4.26.apk",
+  "size": 526790,
+  "sha256": "393a1e0f9d907ca43bb24a80078633d2f3f3725bf9ef8002e594cf3876c0d0bf",
+  "notes": "Hold the clock to change it: Nixie tubes, LED, flip cards and more dials, any size, fonts, bold, italic, outline, glow, colors and seconds."
 }
