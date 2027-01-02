@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "0.4.27",
-  "file": "Flipside-0.4.27.apk",
-  "size": 530886,
-  "sha256": "f6e4e64bb7197a5a09ddf30835430a9cec131ce8c40275f3f1f9d2e44cca1e10",
-  "notes": "Put the weather on your clock (hold the clock, then Weather), and make the clock or its background see-through (Opacity)."
+  "versionCode": 36,
+  "versionName": "0.4.28",
+  "file": "Flipside-0.4.28.apk",
+  "size": 534982,
+  "sha256": "a1c0a445064af75ad21019ca6ee0396191c2a7eeec434cac1b71981f6ce50c80",
+  "notes": "Weather on your clock (hold the clock, then Weather), a see-through clock (Opacity), and bug reports you can send from Help."
 }
