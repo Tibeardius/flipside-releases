@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "0.4.26",
-  "file": "Flipside-0.4.26.apk",
-  "size": 526790,
-  "sha256": "393a1e0f9d907ca43bb24a80078633d2f3f3725bf9ef8002e594cf3876c0d0bf",
-  "notes": "Hold the clock to change it: Nixie tubes, LED, flip cards and more dials, any size, fonts, bold, italic, outline, glow, colors and seconds."
+  "versionCode": 35,
+  "versionName": "0.4.27",
+  "file": "Flipside-0.4.27.apk",
+  "size": 530886,
+  "sha256": "f6e4e64bb7197a5a09ddf30835430a9cec131ce8c40275f3f1f9d2e44cca1e10",
+  "notes": "Put the weather on your clock (hold the clock, then Weather), and make the clock or its background see-through (Opacity)."
 }
