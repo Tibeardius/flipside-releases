@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "0.4.28",
-  "file": "Flipside-0.4.28.apk",
-  "size": 534982,
-  "sha256": "a1c0a445064af75ad21019ca6ee0396191c2a7eeec434cac1b71981f6ce50c80",
-  "notes": "Weather on your clock (hold the clock, then Weather), a see-through clock (Opacity), and bug reports you can send from Help."
+  "versionCode": 37,
+  "versionName": "0.4.29",
+  "file": "Flipside-0.4.29.apk",
+  "size": 547270,
+  "sha256": "1524262ddb43fc14701effb09aadb9a884974ffa4663ea36248816488975a038",
+  "notes": "Weather by itself (hold an empty spot, then Add the weather) and forecasts: next hours, 3, 5 or 7 days, there and on your clock."
 }
